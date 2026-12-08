@@ -28,7 +28,7 @@ window.NEXLYR_CONFIG = {
   /* ── 5. Behaviour switches ───────────────────────────────────── */
   // Consent banner shows only to EU/UK/EEA-looking visitors.
   // Set true to show it to everyone.
-  CONSENT_BANNER_EVERYWHERE: false,
+  CONSENT_BANNER_EVERYWHERE: true,
 
   // Open WhatsApp with the enquiry pre-filled after submitting?
   // false = the lead is saved to Supabase only, and the visitor goes

@@ -270,10 +270,12 @@
       '.nxc p{margin:0 0 14px;color:#98A3B6}' +
       '.nxc a{color:#5FE1FF;text-decoration:underline;text-underline-offset:3px}' +
       '.nxc div{display:flex;gap:9px;flex-wrap:wrap}' +
-      '.nxc button{flex:1;min-width:120px;padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.13);' +
+      '.nxc button{flex:1;min-width:120px;padding:10px 16px;border-radius:10px;border:1px solid rgba(255,255,255,.13);' +
       'background:transparent;color:#F3F6FA;cursor:pointer;font-size:13px;font-weight:500;transition:.25s}' +
       '.nxc button:hover{border-color:rgba(255,255,255,.24);background:rgba(255,255,255,.045)}' +
       '.nxc button.y{background:linear-gradient(104deg,#7FEBFF,#18C8F0 46%,#0C7FC4);border-color:transparent;color:#06070B;font-weight:600}' +
+      '@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.nxc{background:rgba(10,17,25,.96)}}' +
+      'body:has(.nxc.on) .bot-launch{opacity:0;pointer-events:none;transition:opacity .3s}' +
       '@media (prefers-reduced-motion:reduce){.nxc{transition:none}}';
     document.head.appendChild(css);
 
